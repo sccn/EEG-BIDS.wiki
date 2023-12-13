@@ -44,3 +44,11 @@ Exporting a collection of datasets to BIDS can also conveniently be done from th
 Note for exporting:
 * Several tasks may be included in a single BIDS container. In this case, the name of the main task can be "mixed tasks" and multiple EEG datasets for different tasks can be contained in a single subject/eeg/ folder.
 * Channel electrodes should not be exported by default if they are template electrode positions. This is because BIDS is about raw data. Electrode positions based on templates (averages) should therefore not be included.
+
+# EEG and eye-tracking alignment
+
+In the testing folder, use the **test_smi.m** function to look at EEG and eye-tracking synchronization. The plot below shows the original eye-tracking data (along with the events plotted as black vertical traces) and on top the joint EEG and eye-tracking data (only the eye-tracking data is shown for comparison). The alignment is near perfect despite the different sampling rates. 
+
+![Screen Shot 2023-12-12 at 5 13 25 PM](https://github.com/sccn/bids-matlab-tools/assets/1872705/bd37a282-5317-4c1e-bd27-e7f9140f3ff7)
+
+See the function **bids_export_example5_eye.m** for how to export joint EEG and eye-tracking data.
