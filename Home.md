@@ -49,6 +49,6 @@ Note for exporting:
 
 In the testing folder, use the **test_smi.m** function to look at EEG and eye-tracking synchronization. The plot below shows the original eye-tracking data (along with the events plotted as black vertical traces) and on top the joint EEG and eye-tracking data (only the eye-tracking data is shown for comparison). The alignment is near perfect despite the different sampling rates. 
 
-![Screen Shot 2023-12-12 at 5 13 25 PM](https://github.com/sccn/bids-matlab-tools/assets/1872705/bd37a282-5317-4c1e-bd27-e7f9140f3ff7)
+![Screen Shot 2023-12-12 at 5 37 25 PM](https://github.com/sccn/bids-matlab-tools/assets/1872705/f2d9f851-b6d9-4e7c-9360-1d7e6880e6b3)
 
 See the function **bids_export_example5_eye.m** for how to export joint EEG and eye-tracking data.
