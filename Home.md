@@ -51,4 +51,4 @@ In the testing folder, use the **test_smi.m** function to look at EEG and eye-tr
 
 ![Screen Shot 2023-12-12 at 5 37 25 PM](https://github.com/sccn/bids-matlab-tools/assets/1872705/f2d9f851-b6d9-4e7c-9360-1d7e6880e6b3)
 
-See the function **bids_export_example5_eye.m** for how to export joint EEG and eye-tracking data.
+See the function [bids_export_example5_eye.m](https://github.com/sccn/bids-matlab-tools/blob/master/bids_export_eye_tracking_example5.m) for how to export joint EEG and eye-tracking data.
