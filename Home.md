@@ -1,7 +1,6 @@
 # Documentation and tutorial videos
 
-[![](<img width="1680" alt="BIDS_doc1play" src="https://github.com/sccn/bids-matlab-tools/assets/1872705/643cc06a-90b5-4697-b1f8-7769dc937bfb">)](https://www.youtube.com/watch?v=du9waxN5Wcc)
-
+<img width="1680" alt="BIDS_doc1play" src="https://github.com/sccn/bids-matlab-tools/assets/1872705/643cc06a-90b5-4697-b1f8-7769dc937bfb">
 
 # Import datasets from BIDS to EEGLAB study
 
